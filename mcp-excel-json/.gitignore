@@ -1,0 +1,30 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# Excel 文件
+*.xlsx
+*.xls
+~$*.xlsx
+~$*.xls
+
+# JSON 数据文件（生成的转换结果）
+*.json
+!package.json
+
+# 日志文件
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.temp
